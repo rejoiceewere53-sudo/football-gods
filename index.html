@@ -1,50 +1,118 @@
-<!doctype html>
-<html lang="en">
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101827"><title>Football Gods | Football Stats & Analysis</title>
-  <script src="https://accounts.google.com/gsi/client" async defer></script>
-  <style>
-    :root{--bg:#0b1220;--panel:#131f32;--panel2:#1a2940;--gold:#f5c451;--text:#f4f7fb;--muted:#a9b6c9;--line:#2a3b55;--green:#54d6a0}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#1a3150 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
-    header{padding:18px max(20px,calc((100% - 1120px)/2));display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);background:#0b1220eF;position:sticky;top:0;z-index:5}
-    .brand{font-weight:900;letter-spacing:1px;color:var(--gold);font-size:20px}.brand span{color:white}.nav{display:flex;gap:18px;align-items:center}.nav a{color:var(--muted);text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:28px 20px 70px}
-    .hero{padding:52px 28px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(120deg,#172943,#101827 70%);text-align:center}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:12px 0}.hero p{color:var(--muted);max-width:650px;margin:0 auto 22px}.btn{border:0;border-radius:10px;padding:11px 17px;font-weight:800;cursor:pointer;background:var(--gold);color:#1b2432}.btn.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
-    section{margin-top:34px}h2{font-size:25px;margin:0 0 14px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}.card h3{margin:0 0 6px}.price{font-size:30px;font-weight:900;color:var(--gold);margin:12px 0}.card ul{padding-left:20px;color:var(--muted);min-height:110px}.tag{font-size:11px;color:var(--green);font-weight:800;letter-spacing:1px}.featured{border-color:var(--gold);box-shadow:0 0 0 1px #f5c45130}.notice{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#101b2c;color:var(--muted);font-size:13px;margin-top:14px}
-    .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}.toolbar select{background:var(--panel);color:var(--text);border:1px solid var(--line);padding:10px;border-radius:9px}.match{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.match:last-child{border:0}.score{font-weight:900;color:var(--gold);white-space:nowrap}.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}.hidden{display:none!important}#adminStatus{color:var(--green);font-size:14px}.footer{border-top:1px solid var(--line);padding:25px 20px;text-align:center;color:var(--muted);font-size:13px}
-    @media(max-width:650px){header{align-items:flex-start;gap:12px;flex-direction:column}.nav{flex-wrap:wrap}.hero{padding:38px 18px}}
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2113.65">
+  <style type="text/css">
+    body {background-color: #0b0f18}
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 30.0px; font: 20.0px '.SF NS'; color: #f1b941; -webkit-text-stroke: #f1b941}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 24.0px; font: 16.0px 'Helvetica Neue'; color: #99a7bd; -webkit-text-stroke: #99a7bd}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; line-height: 18.0px; font: 12.0px 'Helvetica Neue'; color: #f1b941; -webkit-text-stroke: #f1b941}
+    p.p5 {margin: 0.0px 18.5px 22.0px 18.5px; text-align: center; line-height: 24.0px; font: 16.0px 'Helvetica Neue'; color: #99a7bd; -webkit-text-stroke: #99a7bd}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; line-height: 24.0px; font: 16.0px 'Helvetica Neue'; color: #151b26; -webkit-text-stroke: #151b26}
+    p.p8 {margin: 0.0px 0.0px 16.0px 0.0px; line-height: 24.0px; font: 16.0px 'Helvetica Neue'; color: #99a7bd; -webkit-text-stroke: #99a7bd}
+    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 45.0px; font: 13.0px 'Helvetica Neue'; color: #99a7bd; -webkit-text-stroke: #99a7bd}
+    p.p11 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 24.0px; font: 11.0px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa; background-color: #141e31}
+    p.p12 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 16.5px; font: 11.0px 'Helvetica Neue'; color: #49d08f; -webkit-text-stroke: #49d08f}
+    p.p13 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 45.0px; font: 30.0px '.SF NS'; color: #f1b941; -webkit-text-stroke: #f1b941}
+    p.p14 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 24.0px; font: 11.0px 'Helvetica Neue'; color: #151b26; -webkit-text-stroke: #151b26; background-color: #f1b941}
+    p.p15 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 19.5px; font: 13.0px 'Helvetica Neue'; color: #99a7bd; -webkit-text-stroke: #99a7bd; background-color: #0e1421}
+    p.p16 {margin: 0.0px 0.0px 13.0px 0.0px; line-height: 19.5px; font: 13.0px 'Helvetica Neue'; color: #99a7bd; -webkit-text-stroke: #99a7bd; background-color: #0e1421}
+    p.p17 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 24.0px; font: 16.0px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa}
+    p.p18 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 24.0px; font: 11.0px Times; color: #f1f5fa; -webkit-text-stroke: #f1f5fa; background-color: #101726}
+    p.p19 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; line-height: 24.0px; font: 11.0px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa; background-color: #141e31}
+    p.p21 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 24.0px; font: 16.0px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa; min-height: 18.0px}
+    p.p22 {margin: 0.0px 0.0px 14.0px 0.0px; line-height: 21.0px; font: 14.0px 'Helvetica Neue'; color: #49d08f; -webkit-text-stroke: #49d08f}
+    p.p23 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; line-height: 19.5px; font: 13.0px 'Helvetica Neue'; color: #99a7bd; -webkit-text-stroke: #99a7bd}
+    li.li2 {margin: 0.0px 0.0px 0.0px 0.0px; line-height: 24.0px; font: 16.0px 'Helvetica Neue'; color: #99a7bd; -webkit-text-stroke: #99a7bd}
+    span.s1 {font: 20.0px '.Apple Color Emoji UI'; font-kerning: none; background-color: rgba(11, 15, 24, 0.94)}
+    span.s2 {font-kerning: none; background-color: rgba(11, 15, 24, 0.94)}
+    span.s3 {font-kerning: none; color: #ffffff; background-color: rgba(11, 15, 24, 0.94); -webkit-text-stroke: 0px #ffffff}
+    span.s4 {font-kerning: none}
+    span.s5 {font-kerning: none; background-color: #f1b941}
+    span.s6 {font-kerning: none; background-color: #101726}
+    span.s7 {font: 30.0px '.SF NS'; font-kerning: none; color: #f1b941; background-color: #101726; -webkit-text-stroke: 0px #f1b941}
+    span.s8 {background-color: #101726; -webkit-text-stroke: 0px #000000}
+    span.s9 {font: 13.0px 'Helvetica Neue'; font-kerning: none; color: #99a7bd; background-color: #101726; -webkit-text-stroke: 0px #99a7bd}
+    ul.ul1 {list-style-type: disc}
   </style>
 </head>
 <body>
-<header><div class="brand">⚽ FOOTBALL <span>GODS</span></div><nav class="nav"><a href="#analysis">Analysis</a><a href="#plans">VIP Plans</a><a href="#admin">Admin</a></nav></header>
-<main class="wrap">
-  <div class="hero"><div class="eyebrow">FOOTBALL • STATS • ANALYSIS</div><h1>Know the game.<br>Understand the numbers.</h1><p>Explore fixtures, results, league tables and football performance analysis in one place.</p><a class="btn" href="#analysis" style="display:inline-block;text-decoration:none">Explore analysis</a></div>
-  <section id="plans"><h2>Membership plans</h2><p class="muted">Choose the level of football analysis you want. Prices can be configured before launch.</p>
-    <div class="grid">
-      <article class="card"><h3>Free</h3><div class="price">₦0 <small style="font-size:13px;color:var(--muted)">/ forever</small></div><ul><li>Fixtures and results</li><li>League tables</li><li>Basic match information</li></ul><button class="btn secondary" type="button" onclick="alert('You are viewing the Free plan.')">Current plan</button></article>
-      <article class="card featured"><div class="tag">POPULAR</div><h3>VIP</h3><div class="price">Set price <small style="font-size:13px;color:var(--muted)">/ month</small></div><ul><li>Everything in Free</li><li>Detailed team form reports</li><li>Player and team comparisons</li><li>Extended match statistics</li></ul><button class="btn" type="button" onclick="subscriptionInfo('VIP')">Choose VIP</button></article>
-      <article class="card"><h3>Premium</h3><div class="price">Set price <small style="font-size:13px;color:var(--muted)">/ month</small></div><ul><li>Everything in VIP</li><li>Advanced performance reports</li><li>Custom analysis dashboards</li><li>Priority access to new features</li></ul><button class="btn secondary" type="button" onclick="subscriptionInfo('Premium')">Choose Premium</button></article>
-    </div><div class="notice">VIP and Premium are displayed as planned paid subscriptions. Checkout is not connected yet; no payment will be taken. Connect a trusted payment provider and confirm prices before accepting subscriptions.</div>
-  </section>
-  <section id="analysis"><h2>Football analysis</h2><p class="muted">Competition fixtures and standings from your configured football data provider.</p>
-    <div class="toolbar"><label for="competition">Competition</label><select id="competition"><option value="PL">Premier League</option><option value="CL">Champions League</option><option value="PD">La Liga</option><option value="SA">Serie A</option><option value="BL1">Bundesliga</option><option value="FL1">Ligue 1</option><option value="DED">Eredivisie</option></select><button class="btn secondary" id="refresh">Refresh data</button><span class="muted" id="dataStatus" aria-live="polite">Loading…</span></div>
-    <div class="grid"><div class="panel"><h3>Matches</h3><div id="matches" class="muted">Loading matches…</div></div><div class="panel"><h3>League table</h3><div id="table" class="muted">Loading standings…</div></div></div>
-    <div class="notice">Data availability depends on your football-data provider and plan. Free data may be delayed; refreshing this page does not turn delayed data into live scores.</div>
-  </section>
-  <section id="admin"><h2>Administrator access</h2><div class="panel"><p class="muted">Sign in with the Google account that has been authorized by the site owner.</p><div id="googleButton"></div><p id="adminStatus" aria-live="polite">Not signed in.</p><div id="adminPanel" class="hidden"><h3>Admin dashboard</h3><p>You are signed in as <strong id="adminEmail"></strong>.</p><p class="muted">Administrator tools can be added here for managing site content and membership settings.</p><button class="btn secondary" id="logout">Sign out</button></div></div>
-  </section>
-</main>
-<footer class="footer">© <span id="year"></span> Football Gods. For football information and educational analysis.</footer>
-<script>
-const $=id=>document.getElementById(id);let googleClientId='';
-function subscriptionInfo(plan){alert(`${plan} membership is planned as a paid subscription. Secure checkout has not been connected yet.`)}
-async function loadConfig(){try{const r=await fetch('/api/config');const c=await r.json();googleClientId=c.googleClientId||'';if(googleClientId&&window.google?.accounts?.id){google.accounts.id.initialize({client_id:googleClientId,callback:handleGoogleCredential});google.accounts.id.renderButton($('googleButton'),{theme:'filled_black',size:'large',shape:'pill',text:'signin_with'});}else if(!googleClientId){$('googleButton').textContent='Google sign-in is not configured yet.';}}catch{$('googleButton').textContent='Could not load sign-in configuration.'}}
-async function handleGoogleCredential(response){$('adminStatus').textContent='Checking administrator access…';try{const r=await fetch('/api/admin/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({credential:response.credential})});const d=await r.json();if(!r.ok)throw new Error(d.error||'Sign-in failed');showAdmin(d.email)}catch(e){$('adminStatus').textContent=e.message}}
-function showAdmin(email){$('adminStatus').textContent='Administrator access confirmed.';$('adminEmail').textContent=email;$('adminPanel').classList.remove('hidden')}
-async function checkAdmin(){try{const r=await fetch('/api/admin/me');if(r.ok){const d=await r.json();showAdmin(d.email)}}catch{}}
-$('logout').addEventListener('click',async()=>{await fetch('/api/admin/logout',{method:'POST'});$('adminPanel').classList.add('hidden');$('adminStatus').textContent='Signed out.'});
-async function loadFootball(){const comp=$('competition').value;$('dataStatus').textContent='Loading…';$('matches').textContent='Loading…';$('table').textContent='Loading…';try{const [mr,sr]=await Promise.all([fetch(`/api/matches?competition=${comp}`),fetch(`/api/standings?competition=${comp}`)]);if(!mr.ok||!sr.ok)throw new Error('Data unavailable. Check your server API token and provider access.');const [m,s]=await Promise.all([mr.json(),sr.json()]);const games=m.matches||[];$('matches').innerHTML=games.length?games.slice(0,12).map(x=>`<div class="match"><span>${esc(x.homeTeam?.name||'TBD')} <b>vs</b> ${esc(x.awayTeam?.name||'TBD')}<br><small class="muted">${esc(x.utcDate?new Date(x.utcDate).toLocaleString():x.status||'')}</small></span><span class="score">${x.score?.fullTime?.home??'-'} : ${x.score?.fullTime?.away??'-'}</span></div>`).join(''):'No fixtures returned.';const rows=s.standings?.[0]?.table||[];$('table').innerHTML=rows.length?rows.slice(0,12).map(t=>`<div class="match"><span>${t.position}. ${esc(t.team?.name||'Team')}</span><b>${t.points} pts</b></div>`).join(''):'No standings returned.';$('dataStatus').textContent='Data updated '+new Date().toLocaleTimeString()}catch(e){$('matches').textContent=e.message;$('table').textContent=e.message;$('dataStatus').textContent='Unavailable'}}
-function esc(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-$('refresh').addEventListener('click',loadFootball);$('competition').addEventListener('change',loadFootball);$('year').textContent=new Date().getFullYear();loadFootball();setInterval(loadFootball,60000);loadConfig();checkAdmin();
-</script>
-</body></html>
+<p class="p1"><span class="s1">⚽</span><span class="s2"><b> FOOTBALL </b></span><span class="s3"><b>GODS</b></span></p>
+<p class="p2"><span class="s2">Analysis</span></p>
+<p class="p2"><span class="s2">VIP Plans</span></p>
+<p class="p2"><span class="s2">Admin</span></p>
+<p class="p3"><span class="s4"><b>FOOTBALL • STATS • ANALYSIS</b></span></p>
+<h1 style="margin: 0.0px 0.0px 12.0px 0.0px; text-align: center; line-height: 58.8px; font: 56.0px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s4"><b>Know the game.<br>
+Understand the numbers.</b></span></h1>
+<p class="p5"><span class="s4">Explore fixtures, results, league tables and football performance analysis in one place.</span></p>
+<p class="p6"><span class="s5"><b>Explore analysis</b></span></p>
+<h2 style="margin: 0.0px 0.0px 14.0px 0.0px; line-height: 37.5px; font: 25.0px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s4"><b>Membership plans</b></span></h2>
+<p class="p8"><span class="s4">Start with the basics, then explore deeper team, player and tactical analysis with higher membership levels.</span></p>
+<h3 style="margin: 0.0px 0.0px 6.0px 0.0px; line-height: 28.1px; font: 18.7px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s6"><b>Free</b></span></h3>
+<p class="p10"><span class="s7"><b>₦0 </b></span><span class="s6"><b>/ forever</b></span></p>
+<ul class="ul1">
+  <li class="li2"><span class="s8"></span><span class="s6">Fixtures and results</span></li>
+  <li class="li2"><span class="s8"></span><span class="s6">League tables</span></li>
+  <li class="li2"><span class="s8"></span><span class="s6">Basic match information</span></li>
+</ul>
+<p class="p11"><span class="s4"><b>Current plan</b></span></p>
+<p class="p12"><span class="s6"><b>POPULAR</b></span></p>
+<h3 style="margin: 0.0px 0.0px 6.0px 0.0px; line-height: 28.1px; font: 18.7px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s6"><b>VIP</b></span></h3>
+<p class="p13"><span class="s6"><b>₦2,000 </b></span><span class="s9"><b>/ month</b></span></p>
+<ul class="ul1">
+  <li class="li2"><span class="s8"></span><span class="s6">Everything in Free</span></li>
+  <li class="li2"><span class="s8"></span><span class="s6">Detailed team-form reports</span></li>
+  <li class="li2"><span class="s8"></span><span class="s6">Player and team comparisons</span></li>
+  <li class="li2"><span class="s8"></span><span class="s6">Extended match statistics</span></li>
+  <li class="li2"><span class="s8"></span><span class="s6">VIP match-analysis articles</span></li>
+</ul>
+<p class="p14"><span class="s4"><b>Choose VIP</b></span></p>
+<h3 style="margin: 0.0px 0.0px 6.0px 0.0px; line-height: 28.1px; font: 18.7px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s6"><b>Premium</b></span></h3>
+<p class="p13"><span class="s6"><b>₦5,000 </b></span><span class="s9"><b>/ month</b></span></p>
+<ul class="ul1">
+  <li class="li2"><span class="s8"></span><span class="s6">Everything in VIP</span></li>
+  <li class="li2"><span class="s8"></span><span class="s6">Advanced tactical breakdowns</span></li>
+  <li class="li2"><span class="s8"></span><span class="s6">In-depth player performance reports</span></li>
+  <li class="li2"><span class="s8"></span><span class="s6">Team style and formation analysis</span></li>
+  <li class="li2"><span class="s8"></span><span class="s6">Premium analysis articles</span></li>
+</ul>
+<p class="p11"><span class="s4"><b>Choose Premium</b></span></p>
+<p class="p15"><span class="s4">Membership prices are displayed for planning. Checkout and secure member access are not connected yet, so these buttons do not take payments or unlock paid content. Any future payment account and subscription service must be set up and supervised by an eligible adult.</span></p>
+<h2 style="margin: 0.0px 0.0px 14.0px 0.0px; line-height: 37.5px; font: 25.0px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s4"><b>Member analysis previews</b></span></h2>
+<p class="p8"><span class="s4">Examples of the extra educational analysis planned for each membership level.</span></p>
+<p class="p12"><span class="s6"><b>VIP PREVIEW</b></span></p>
+<h3 style="margin: 0.0px 0.0px 6.0px 0.0px; line-height: 28.1px; font: 18.7px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s6"><b>Team form report</b></span></h3>
+<p class="p8"><span class="s6">Review recent results, scoring patterns, defensive trends and home-versus-away performance.</span></p>
+<p class="p16"><span class="s4">VIP members will receive the full report when secure membership access is added.</span></p>
+<p class="p12"><span class="s6"><b>VIP PREVIEW</b></span></p>
+<h3 style="margin: 0.0px 0.0px 6.0px 0.0px; line-height: 28.1px; font: 18.7px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s6"><b>Player comparison</b></span></h3>
+<p class="p8"><span class="s6">Compare appearances, goals, assists and other available performance statistics.</span></p>
+<p class="p16"><span class="s4">Full comparisons are planned for VIP and Premium members.</span></p>
+<p class="p12"><span class="s6"><b>PREMIUM PREVIEW</b></span></p>
+<h3 style="margin: 0.0px 0.0px 6.0px 0.0px; line-height: 28.1px; font: 18.7px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s6"><b>Tactical breakdown</b></span></h3>
+<p class="p8"><span class="s6">Explore formations, pressing approaches, possession patterns and how teams create chances.</span></p>
+<p class="p16"><span class="s4">Full tactical reports are planned for Premium members.</span></p>
+<p class="p15"><span class="s4">These are preview descriptions, not locked or paid reports yet. A secure backend is required to verify memberships and protect exclusive articles.</span></p>
+<h2 style="margin: 0.0px 0.0px 14.0px 0.0px; line-height: 37.5px; font: 25.0px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s4"><b>Football analysis</b></span></h2>
+<p class="p8"><span class="s4">Competition fixtures and standings from your configured football data provider.</span></p>
+<p class="p17"><span class="s4">Competition</span></p>
+<p class="p18"><span class="s4">Premier LeagueChampions LeagueLa LigaSerie ABundesligaLigue 1Eredivisie</span></p>
+<p class="p19"><span class="s4"><b>Refresh data</b></span></p>
+<p class="p2"><span class="s4">Loading…</span></p>
+<h3 style="margin: 0.0px 0.0px 18.7px 0.0px; line-height: 28.1px; font: 18.7px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s6"><b>Matches</b></span></h3>
+<p class="p2"><span class="s6">Loading matches…</span></p>
+<h3 style="margin: 0.0px 0.0px 18.7px 0.0px; line-height: 28.1px; font: 18.7px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s6"><b>League table</b></span></h3>
+<p class="p2"><span class="s6">Loading standings…</span></p>
+<p class="p15"><span class="s4">Data availability depends on your football-data provider and plan. Free data may be delayed; refreshing this page does not turn delayed data into live scores.</span></p>
+<h2 style="margin: 0.0px 0.0px 14.0px 0.0px; line-height: 37.5px; font: 25.0px 'Helvetica Neue'; color: #f1f5fa; -webkit-text-stroke: #f1f5fa"><span class="s4"><b>Administrator access</b></span></h2>
+<p class="p8"><span class="s6">Sign in with the Google account that has been authorized by the site owner.</span></p>
+<p class="p21"><span class="s4"></span><br></p>
+<p class="p22"><span class="s6">Not signed in.</span></p>
+<p class="p23"><span class="s4">© Football Gods. For football information and educational analysis.</span></p>
+</body>
+</html>
