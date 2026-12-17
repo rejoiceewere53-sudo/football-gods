@@ -47,7 +47,18 @@ async function loadFootball(){const comp=$('competition').value;$('dataStatus').
 function esc(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 $('refresh').addEventListener('click',loadFootball);$('competition').addEventListener('change',loadFootball);$('year').textContent=new Date().getFullYear();loadFootball();setInterval(loadFootball,60000);loadConfig();checkAdmin();
 </script>
-</body></html>
+const firebaseConfig = {
+    apiKey: "AIzaSyAe8LaGPIWLUnjiUFdsrFWjRfDq3NEECjQ",
+    authDomain: "football-gods.firebaseapp.com",
+    projectId: "football-gods",
+    storageBucket: "football-gods.firebasestorage.app",
+    messagingSenderId: "33671438326",
+    appId: "1:33671438326:web:453beeb42147def671f1d7",
+    measurementId: "G-ZBF69ZVQ53"
+  };
+</body>
+
+
 <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
 <html>
 <head>
@@ -163,5 +174,85 @@ Understand the numbers.</b></span></h1>
 <p class="p21"><span class="s4"></span><br></p>
 <p class="p22"><span class="s6">Not signed in.</span></p>
 <p class="p23"><span class="s4">© Football Gods. For football information and educational analysis.</span></p>
+Skip to main content
+Firebase logo
+Football Gods
+Project settings
+Project settings
+General
+Cloud Messaging
+Integrations
+Service accounts
+Data privacy
+Users and permissions
+Alerts
+Your project
+Project name
+Football Gods
+Project ID 
+football-gods
+Project number 
+33671438326
+Environment
+This setting customizes your project for different stages of the app lifecycle
+Environment type
+Unspecified
+Public settings
+These settings control instances of your project shown to the public
+Public-facing name 
+project-33671438326
+Support email 
+seongchoi08@gmail.com
+Your apps
+Web apps
+Football Gods
+Web App
+App nickname
+Football Gods
+App ID 
+1:33671438326:web:453beeb42147def671f1d7
+note:
+This app isn't linked to a Google Analytics stream. To enable Analytics reporting, create a stream for this app.
+SDK setup and configuration
+
+npm
+
+CDN
+
+Config
+Load Firebase JavaScript SDK libraries from the CDN (content delivery network). Learn more.
+
+Copy and paste these scripts into the bottom of your <body> tag, but before you use any Firebase services:
+
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyAe8LaGPIWLUnjiUFdsrFWjRfDq3NEECjQ",
+    authDomain: "football-gods.firebaseapp.com",
+    projectId: "football-gods",
+    storageBucket: "football-gods.firebasestorage.app",
+    messagingSenderId: "33671438326",
+    appId: "1:33671438326:web:453beeb42147def671f1d7",
+    measurementId: "G-ZBF69ZVQ53"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+Are you using npm and a bundler like webpack or Rollup? Check out the modular SDK.
+
+Learn more about Firebase for web: Get Started, Web SDK API Reference, Samples
+
+Use this number to identify your app when you contact Firebase support.
+Supercharge your development! Try Cloud Shell to access the built-in Firebase CLI and run Firebase emulators directly in a virtual machine.
+
 </body>
 </html>
